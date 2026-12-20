@@ -1,3 +1,92 @@
+/* ========================================
+   APRESENTAÇÃO DOS CHALÉS
+======================================== */
+
+.secao-apresentacao-chales {
+    max-width: 1100px;
+    margin: 70px auto 60px;
+    padding: 0 30px;
+    text-align: center;
+}
+
+.secao-apresentacao-chales .subtitulo-secao {
+    display: block;
+    color: var(--cor-destaques);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.secao-apresentacao-chales h1 {
+    color: var(--cor-primaria);
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.secao-apresentacao-chales p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: var(--cor-texto);
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   CONTEÚDO DOS CHALÉS
+======================================== */
+
+.secao-chale {
+    max-width: 1200px;
+    margin: 0 auto 70px;
+    padding: 0 30px;
+}
+
+.chale-conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.chale-conteudo h2 {
+    color: var(--cor-primaria);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.chale-conteudo p {
+    color: var(--cor-texto);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   ESTRUTURA ADAPTADA
+======================================== */
+
+.chale-adaptado {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 20px 25px;
+    background: rgba(143, 185, 165, 0.15);
+    border-left: 4px solid var(--cor-secundaria);
+    border-radius: 8px;
+}
+
+.chale-adaptado h3 {
+    color: var(--cor-primaria);
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.chale-adaptado p {
+    margin: 0;
+    line-height: 1.7;
+}
+
 .chale-galeria {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
