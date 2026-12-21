@@ -1,0 +1,222 @@
+
+/* ========================================
+   APRESENTAÇÃO DA GALERIA
+======================================== */
+
+.secao-apresentacao-galeria {
+    max-width: 1100px;
+    margin: 70px auto 60px;
+    padding: 0 30px;
+    text-align: center;
+}
+
+.secao-apresentacao-galeria .subtitulo-secao {
+    display: block;
+    color: var(--cor-destaques);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.secao-apresentacao-galeria h1 {
+    color: var(--cor-primaria);
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.secao-apresentacao-galeria p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: var(--cor-texto);
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   GRADE DE FOTOGRAFIAS
+======================================== */
+
+.secao-galeria {
+    max-width: 1260px;
+    margin: 0 auto 70px;
+    padding: 0 30px;
+}
+
+.galeria-fotos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    align-items: start;
+}
+
+.foto-galeria {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+.foto-galeria img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+.foto-galeria:hover {
+    transform: translateY(-4px);
+}
+
+.foto-galeria:hover img {
+    transform: scale(1.03);
+}
+
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 900px) {
+    .galeria-fotos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .secao-apresentacao-galeria {
+        margin: 45px auto;
+        padding: 0 20px;
+    }
+
+    .secao-apresentacao-galeria h1 {
+        font-size: 30px;
+    }
+
+    .secao-galeria {
+        padding: 0 15px;
+    }
+
+    .galeria-fotos {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}
+
+
+/* ========================================
+   LIGHTBOX
+======================================== */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.94);
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.lightbox.ativo {
+    display: flex;
+}
+
+.lightbox-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    max-width: 90%;
+    max-height: 90vh;
+}
+
+.lightbox img {
+    display: block;
+    max-width: 100%;
+    max-height: 82vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    animation: aparecer-imagem 0.25s ease;
+}
+
+.lightbox-contador {
+    color: white;
+    font-size: 14px;
+    font-family: var(--fonte-principal);
+    opacity: 0.85;
+}
+
+.lightbox button {
+    position: absolute;
+    border: none;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 40px;
+    transition: opacity 0.2s ease;
+}
+
+.lightbox button:hover {
+    opacity: 0.65;
+}
+
+.lightbox-fechar {
+    top: 15px;
+    right: 25px;
+}
+
+.lightbox-anterior {
+    left: 20px;
+}
+
+.lightbox-proxima {
+    right: 20px;
+}
+
+@keyframes aparecer-imagem {
+    from {
+        opacity: 0.4;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 600px) {
+    .lightbox {
+        padding: 15px;
+    }
+
+    .lightbox-conteudo {
+        max-width: 85%;
+    }
+
+    .lightbox img {
+        max-height: 75vh;
+    }
+
+    .lightbox button {
+        font-size: 28px;
+    }
+
+    .lightbox-anterior {
+        left: 0;
+    }
+
+    .lightbox-proxima {
+        right: 0;
+    }
+}
+
