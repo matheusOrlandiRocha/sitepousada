@@ -15,9 +15,13 @@ const imagemProxima = document.getElementById("imagem-proxima");
 
 // Identifica as galerias existentes na página
 const galerias = Array.from(
-    document.querySelectorAll(".chale-galeria, .galeria-fotos")
+    document.querySelectorAll(
+        ".chale-galeria, .galeria-fotos, .galeria-passeio"
+    )
 ).map(galeria => Array.from(
-    galeria.querySelectorAll(".foto-chale img, .foto-galeria img")
+    galeria.querySelectorAll(
+        ".foto-chale img, .foto-galeria img, .foto-passeio img"
+    )
 )).filter(fotos => fotos.length > 0);
 
 

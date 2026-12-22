@@ -1,145 +1,439 @@
 <!DOCTYPE html>
+
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="X-UA-Compatible" content="IE-edge">
-    <title>Pousada Quatro Estações</title>
-    <link rel="stylesheet" type="text/css" href="../_css/estilo.css">
-    <style>
-            @import url('https://fonts.googleapis.com/css2?family=Titillium+Web&display=swap');
-            
-            @import url('https://fonts.googleapis.com/css2?family=Momo+Signature&family=Quicksand:wght@300..700&display=swap');
 
-            p {
+    <head>
+    
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-                text-indent: 50px;
-                text-align: justify;
-                text-align: center;
-            }
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
 
-            h1 {
+        <title>Pousada 4 Estações</title>
 
-                background-color: bisque;
-                text-align: center;
-            }
+         <link rel="stylesheet" href="../_css/global.css?v=1.1">
+        <link rel="stylesheet" href="../_css/passeios.css?v=1.1">
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
-            h3 {
 
-                background-color: bisque;
-                text-align: center;
-            }
+    </head>
 
-            figure.passeios {
-                display: inline-block;
-                position: relative;
-                left: 500px;  
-                border: 2px solid white;
-                box-shadow: 1px 1px 10px black;   
-            }
+    <body>
 
-            figure.passeios {
-
-                width: auto;
-                height: auto;
-            }
-
-            figure.passeios figcaption {
-        font-weight: bold;
-        width: 100%;
-        height: 100%;
-        padding: 10px;
-        box-sizing: border-box;
-        position: absolute;
-        padding: 0px;
-        bottom: -220px;
-            
-        }
-
-    </style>
-</head>
-
-<script  language="javascript" src="../javascript/funcoes.js"></script>
-
-<body>
     <div id="interface">
+
         <header id="cabecalho">
-            <div>
-                <img  id="icone" src="../_imagens/logo.jpg" alt="Logo da Pousada Quatro Estações">
-                <div>
-                    <h1>Pousada Quatro Estações</h1>
-                    <p><u>Lindos chalés e uma experiência inesquecível no coração da Serra do Cipó!</u></p>
-                </div>
+
+            <div class="identidade">
+                
+                <img  id="icone" src="../assets/logo/logo-transparente.png" alt="Logo da Pousada Quatro Estações">
+
+                    <div id="titulo">
+
+                        <h1>Pousada <span>4 Estações</span></h1>
+
+                        <p>Lindos chalés e uma experiência inesquecível no coração da Serra do Cipó!</p>
+
+                    </div>
+                    
             </div>
 
             <nav id="menu"> 
-                <h1>Menu Principal</h1>
+                <h2>Menu Principal</h2>
                     <ul>
-                        <li><a href="index.html" target="_self">Home</a></li>
+                        <li>
+                            <a href="index.html" target="_self">Home</a>
+                        </li>
 
-                        <li><a href="a-pousada.html">A pousada</a></li>
+                        <li>
+                            <a href="a-pousada.html">A Pousada</a>
+                        </li>
                         
-                        <li><a href="chales.html">Chalés</a></li>
+                        <li>
+                            <a href="chales.html">Chalés</a>
+                        </li>
 
-                        <li><a href="galeria.html">Galeria</a></li>
+                        <li>
+                            <a href="galeria.html">Galeria</a>
+                        </li>
 
-                        <li><a href="passeios.html">Passeios</a></li>
+                        <li>
+                            <a href="passeios.html">Passeios</a>
+                        </li>
                         
-                        <li><a href="localizacao.html">Localização</a></li>
+                        <li>
+                            <a href="localizacao.html">Localização</a>
+                        </li>
 
-                        <li><a href="https://linktr.ee/pousadaquatroestacoes.mg?utm_source=linktree_admin_share&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnVXB4hW0MMFczbDpjatLSqTaYoGHWdyz87wQBI-bUJ0qDTFBNhIHwtB2xnb8_aem_V6xPoeLl072eEcXCyvTsLA" rel="noopener">Reservas</a></li>
+                        <li>
+                            <a class="link-reserva" href="https://linktr.ee/pousadaquatroestacoes.mg?utm_source=linktree_admin_share&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnVXB4hW0MMFczbDpjatLSqTaYoGHWdyz87wQBI-bUJ0qDTFBNhIHwtB2xnb8_aem_V6xPoeLl072eEcXCyvTsLA" rel="noopener">Reservas</a>
+                        </li>
 
                     </ul>
             </nav>
             
         </header>
 
-<body>
+    <main id="conteudo-principal">
 
-            <h1>Passeios e Aventuras na Serra – Explore o Cipó como Nunca!</h1>
+        <!-- APRESENTAÇÃO -->
+        <section class="secao-apresentacao-passeios">
 
-<p>Para tornar sua estadia ainda mais especial, nossa pousada oferece experiências únicas de aventura e contato direto com a natureza exuberante da Serra do Cipó. São atividades cuidadosamente selecionadas para quem deseja explorar a região de forma divertida, segura e inesquecível.</p>
+            <span class="subtitulo-secao">Explore a Serra do Cipó</span>
 
-<h3>Quadriciclos 500 cilindradas – Potência e Emoção</h3>
+            <h1>Passeio de Quadriciclo</h1>
 
-<p>Viva a adrenalina de pilotar quadriciclos de 500 cilindradas em trilhas que passam por belíssimos cenários naturais. Com acompanhamento profissional e seguro aventura incluso, o passeio garante emoção com total segurança.</p>
+            <p>
+                Uma experiência diferente para aproveitar a natureza
+                e conhecer um pouco mais da região. Partindo da
+                Pousada Quatro Estações, o passeio percorre estradas
+                de terra até o tradicional Bar da Tica e o Rio Parauninha.
+            </p>
 
-<h3>Jeep 4x4 – Conforto e Aventura Off-Road</h3>
+        </section>
 
-<p>Embarque em um passeio de Jeep 4x4 e descubra paisagens incríveis enquanto atravessa trechos de estrada e trilhas que revelam toda a essência da Serra do Cipó. A atividade conta com seguro aventura para maior tranquilidade dos participantes.</p>
 
-<h3>Caiaques – Conexão com a Natureza</h3>
+        <!-- EXPERIÊNCIA -->
+        <section class="secao-experiencia">
 
-<p>Navegue com calma e contemplação pelas águas cristalinas dos rios Cipó e Parauninha. Os passeios de caiaque, também com seguro aventura, proporcionam momentos de paz, diversão e total integração com a natureza.</p>
+            <div class="experiencia-conteudo">
 
-<h3>Região dos Rios Cipó e Parauninha – Um convite à aventura</h3>
+                <h2>Uma aventura sobre quatro rodas</h2>
 
-<p>Todos os passeios acontecem na belíssima região dos rios Cipó e Parauninha, áreas conhecidas por suas águas transparentes, mata preservada e cenários ideais para quem ama natureza e novas experiências.</p>
-    <figure class="passeios">
-        <img  src="../_imagens/canoagem-no-rio-cipo.jpg" alt="Imagem da canoagem e kaiak pelos rios vastos da serra do Cipó.">
-        <img  src="../_imagens/rio-cipo.jpg" alt="Imagem da canoagem e kaiak pelos rios vastos da serra do Cipó.">
-            <figcaption>
-                <p>fonte : https://portalserradocipo.com.br/ </p>
-            </figcaption>
-    </figure>
-<h3>Duração dos Passeios</h3>
+                <p>
+                    Aventure-se em um passeio de quadriciclo por um
+                    percurso de aproximadamente <strong>7 km de estrada
+                    de terra</strong>, com destino ao tradicional
+                    <strong>Bar da Tica</strong>, conhecido por sua
+                    deliciosa comida mineira.
+                </p>
 
-<p>Cada atividade possui duração aproximada entre 2h e 3h, variando conforme o trajeto, o clima e o ritmo do grupo.</p>
+                <p>
+                    A experiência também inclui a possibilidade de
+                    acessar o <strong>Rio Parauninha</strong>, um lugar
+                    especial para nadar, relaxar e registrar belas fotos
+                    em meio à natureza.
+                </p>
 
-<h3>Valores</h3>
+            </div>
 
-<p>Os valores dos passeios são informados diretamente no contato com nossa equipe, garantindo sempre a melhor proposta para a sua experiência.</p>
-        
+            <div class="experiencia-foto">
 
-</body>
+                <img
+                    src="../assets/fotos/passeios/NOME-DA-FOTO.jpg"
+                    alt="Passeio de quadriciclo na Serra do Cipó"
+                    loading="lazy">
 
-        <footer>
-    <b>🌺 Viva dias de descanso e encantamento na Serra do Cipó!</b><br>
-<b>Entre em contato e garanta sua reserva.</b><br>
-📞 <a href="https://linktr.ee/pousadaquatroestacoes.mg?utm_source=linktree_admin_share&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnVXB4hW0MMFczbDpjatLSqTaYoGHWdyz87wQBI-bUJ0qDTFBNhIHwtB2xnb8_aem_V6xPoeLl072eEcXCyvTsLA" target="_blank" rel="noopener">WhatsApp / Telefone</a> | 📍 <a href="https://maps.app.goo.gl/p7wsW52tPYMvb3zo6" target="_blank" rel="noopener">Localização no Google Maps</a> | <a href="https://www.instagram.com/pousadaquatroestacoes.mg/" target="_blank" rel="noopener">Instagram</a>
-</footer>
+            </div>
+
+        </section>
+
+
+       
+        <!-- GALERIA DE FOTOS -->
+        <section class="secao-fotos-passeio">
+            <div class="titulo-secao-passeio">
+                <span class="subtitulo-secao">Conheça a experiência</span>
+                <h2>Momentos do passeio</h2>
+            </div>
+
+            <div class="galeria-passeio">
+
+                <figure class="foto-passeio">
+                    <img src="../assets/fotos/passeios/passeios(1).jpeg"
+                        alt="Quadriciclo durante o passeio"
+                        loading="lazy">
+                </figure>
+
+                <figure class="foto-passeio">
+                    <img src="../assets/fotos/passeios/passeios(2).jpeg"
+                        alt="Passeio de quadriciclo na Serra do Cipó"
+                        loading="lazy">
+                </figure>
+
+                <figure class="foto-passeio">
+                    <img src="../assets/fotos/passeios/passeios(3).jpeg"
+                        alt="Paisagem durante o percurso"
+                        loading="lazy">
+                </figure>
+
+                <figure class="foto-passeio">
+                    <img src="../assets/fotos/passeios/passeios(4).jpeg"
+                        alt="Experiência de aventura de quadriciclo"
+                        loading="lazy">
+                </figure>
+
+                <figure class="foto-passeio">
+                    <img src="../assets/fotos/passeios/passeios(5).jpeg"
+                        alt="Natureza da região da Serra do Cipó"
+                        loading="lazy">
+                </figure>
+
+                <figure class="foto-passeio">
+                    <img src="../assets/fotos/passeios/passeios(6).jpeg"
+                        alt="Passeio em meio à natureza"
+                        loading="lazy">
+                </figure>
+
+                <figure class="foto-passeio">
+                    <img src="../assets/fotos/passeios/passeios(7).jpeg"
+                        alt="Momentos do passeio de quadriciclo"
+                        loading="lazy">
+                </figure>
+
+            </div>
+        </section>
+
+
+
+        <!-- VÍDEOS -->
+        <section class="secao-videos-passeio">
+
+            <div class="titulo-secao-passeio">
+                <span class="subtitulo-secao">Veja de perto</span>
+                <h2>O passeio em movimento</h2>
+            </div>
+
+            <div class="galeria-videos">
+
+                <div class="video-passeio">
+                    <video controls preload="none" playsinline>
+                        <source src="../assets/videos/videos(1).mp4" type="video/mp4">
+                        Seu navegador não suporta vídeos.
+                    </video>
+                </div>
+
+                <div class="video-passeio">
+                    <video controls preload="none" playsinline>
+                        <source src="../assets/videos/videos(2).mp4" type="video/mp4">
+                        Seu navegador não suporta vídeos.
+                    </video>
+                </div>
+
+                <div class="video-passeio">
+                    <video controls preload="none" playsinline>
+                        <source src="../assets/videos/videos(3).mp4" type="video/mp4">
+                        Seu navegador não suporta vídeos.
+                    </video>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- INFORMAÇÕES E VALORES -->
+        <section class="secao-informacoes-passeio">
+
+            <span class="subtitulo-secao">Prepare sua experiência</span>
+
+            <h2>Informações do passeio</h2>
+
+            <div class="informacoes-passeio">
+
+                <div class="item-informacao">
+                    <strong>Duração</strong>
+                    <span>1h30</span>
+                </div>
+
+                <div class="item-informacao">
+                    <strong>Percurso</strong>
+                    <span>7 km de estrada de terra</span>
+                </div>
+
+                <div class="item-informacao">
+                    <strong>Quadriciclo</strong>
+                    <span>R$ 330,00 para até 2 pessoas</span>
+                </div>
+
+                <div class="item-informacao">
+                    <strong>Acesso ao rio</strong>
+                    <span>Taxa adicional de R$ 15,00</span>
+                </div>
+
+            </div>
+
+            <p class="observacao-passeio">
+                O passeio e o acesso ao rio são cobrados à parte
+                da hospedagem.
+            </p>
+
+        </section>
+
+
+        <!-- MAPA -->
+        <section class="secao-rota-passeio">
+
+            <span class="subtitulo-secao">Conheça o caminho</span>
+
+            <h2>Da pousada ao Bar da Tica</h2>
+
+            <p>
+                Confira o percurso do passeio, com saída da
+                Pousada Quatro Estações e destino ao Bar da Tica.
+            </p>
+
+            <div class="mapa-passeio">
+
+                <!-- INSERIR MAPA AQUI -->
+
+            </div>
+
+        </section>
+
+                <!-- LIGHTBOX -->
+        <div class="lightbox" id="lightbox">
+
+            <button class="lightbox-fechar" id="fechar-lightbox"
+                    aria-label="Fechar imagem">
+                &times;
+            </button>
+
+            <button class="lightbox-anterior" id="imagem-anterior"
+                    aria-label="Imagem anterior">
+                &#10094;
+            </button>
+
+            <div class="lightbox-conteudo">
+
+                <img id="imagem-ampliada" src="" alt="">
+
+                <span class="lightbox-contador" id="contador-fotos">
+                    1 / 7
+                </span>
+
+            </div>
+
+            <button class="lightbox-proxima" id="imagem-proxima"
+                    aria-label="Próxima imagem">
+                &#10095;
+            </button>
+
+        </div>
+
+    </main>
+
+<footer id="rodape">
+
+        <div class="rodape-conteudo">
+
+            <div class="rodape-identidade">
+
+                <img
+                    src="../assets/logo/logo.jpg"
+                    alt="Logo da Pousada Quatro Estações"
+                >
+
+                <div>
+                    <strong>Pousada 4 Estações</strong>
+
+                    <p>
+                        Viva dias de descanso e encantamento
+                        na Serra do Cipó!
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="rodape-contato">
+
+                <h2>Entre em contato</h2>
+
+                <p>
+                    Garanta sua reserva e venha conhecer
+                    a Serra do Cipó.
+                </p>
+
+                <div class="rodape-links">
+
+                    <a
+                        href="https://linktr.ee/pousadaquatroestacoes.mg"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        <img src="../assets/logo/whatsapp.png" alt="Logo do WhatsApp"> WhatsApp / Telefone
+                    </a>
+
+                    <a
+                        href="https://maps.app.goo.gl/p7wsW52tPYMvb3zo6"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        📍 Google Maps
+                    </a>
+
+                    <a
+                        href="https://www.instagram.com/pousadaquatroestacoes.mg/"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        <img src="../assets/logo/instagram.png" alt="Logo do instagram"> Instagram
+                    </a>
+
+                    <a 
+                    href="https://www.booking.com/hotel/br/pousada-quatro-estacoes-santana-do-riacho1.pt-br.html?label=pt-br-booking-desktop-9_uvqir24qvA6x6xGiDvCQS652828998892%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-65526620%3Alp9209220%3Ali%3Adec%3Adm&aid=2311236&ucfs=1&arphpl=1&checkin=2026-10-06&checkout=2026-10-08&dest_id=900051831&dest_type=city&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=10&hapos=10&sr_order=popularity&nflt=review_score%3D90&srpvid=652589d1f2ff050e&srepoch=1788032364&all_sr_blocks=1034021901_400330999_2_1_0&highlighted_blocks=1034021901_400330999_2_1_0&matching_block_id=1034021901_400330999_2_1_0&sr_pri_blocks=1034021901_400330999_2_1_0__70000&from=searchresults" 
+                    target="_blank"
+                    rel="noopener">
+                    
+                    <img src="../assets/fotos/footer/booking.png" alt="Logo da Booking.com"> Booking
+                </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="rodape-destinos">
+
+                <h2>Conheça a região:</h2>
+
+                <div class="rodape-logos">
+
+                    <a href="https://institutoestradareal.com.br/" target="_blank" rel="noopener">
+                        <img
+                            src="../assets/fotos/footer/estradareal.png"
+                            alt="Logo Estrada Real"
+                        >
+                    </a>
+
+                    <a href="https://linktr.ee/parquenacionaldaserradocipo" target="_blank" rel="noopener">
+                        <img
+                            src="../assets/fotos/footer/pq-logo.png"
+                            alt="Logo do Parque Nacional da Serra do Cipó"
+                        >
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="rodape-final">
+
+            <p>
+                © 2026 Pousada 4 Estações
+            </p>
+
+            <p>
+                Serra do Cipó - Minas Gerais
+            </p>
+
+        </div>
+
+        </footer>
 
     </div>
+
+
+    <script src="../JS/script.js"></script>
+
+
 </body>
+
+
+
 </html>
-   
+      
