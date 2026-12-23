@@ -119,7 +119,10 @@ ul {
     transition: 0.5s;
 }
 
-#icone:hover {
+/* EFEITO LUA E SOL */
+
+#icone:hover,
+#icone.ativo {
 
     background-color: rgb(247, 240, 171);
     box-shadow: 2px 2px 50px rgb(247, 240, 171);

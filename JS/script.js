@@ -199,3 +199,18 @@ if (
     }, { passive: true });
 
 }
+
+
+    // EFEITO LUA E SOL NA LOGO
+
+    const logo = document.querySelector("#icone");
+
+    if (logo) {
+
+        logo.addEventListener("click", () => {
+
+            logo.classList.toggle("ativo");
+
+        });
+
+    }

@@ -15,6 +15,7 @@
          <link rel="stylesheet" href="../_css/global.css?v=1.1">
         <link rel="stylesheet" href="../_css/passeios.css?v=1.1">
         <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 
 
     </head>
@@ -301,18 +302,23 @@
 
             <div class="mapa-passeio">
 
-                <iframe
-                    src="https://www.google.com/maps?output=embed&saddr=-19.3315975,-43.6220849&daddr=-19.2817033,-43.6287387"
-                    width="100%"
-                    height="400"
-                    style="border:0;"
-                    allowfullscreen
-                    loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade"
-                    title="Rota da Pousada Quatro Estações até a Pousada da Tica">
-                </iframe>
+                <div
+                    id="mapa-passeio"
+                    role="application"
+                    aria-label="Mapa interativo do passeio de quadriciclo">
+                </div>
 
             </div>
+
+            <a
+                class="link-mapa-google"
+                href="https://www.google.com/maps/dir/Pousada+4+Esta%C3%A7%C3%B5es+(Serra+do+Cip%C3%B3),+ALAMEDA+MILHO+VERDE,+66+-+Serra+do+Cip%C3%B3,+Santana+do+Riacho+-+MG,+35847-000/Pousada+da+Tica,+P99C%2B8G+-+Serra+do+Cip%C3%B3,+Santana+do+Riacho+-+MG,+35845-000/@-19.3317386,-43.6323253,15z/am=t/data=!4m18!4m17!1m5!1m1!1s0xa5ef5d834b6405:0x234a2f5e1705d670!2m2!1d-43.6220849!2d-19.3315975!1m5!1m1!1s0xa5f1003ac95089:0xe6ce6a66c1997ea5!2m2!1d-43.6287387!2d-19.2817033!3e9!6m3!1i0!2i0!3i0?entry=ttu"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                Ver trajeto no Google Maps
+
+            </a>
 
         </section>
 
@@ -464,6 +470,12 @@
 
 
     <script src="../JS/script.js"></script>
+
+    <script src="../JS/script.js"></script>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="../JS/mapa-passeio.js"></script>
 
 
 </body>
